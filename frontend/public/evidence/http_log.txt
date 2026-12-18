@@ -1,0 +1,13 @@
+# HTTP log - one line per request: date time | client | method | host | path | status
+2025-11-08 02:09:50 | 192.168.1.20 | GET | intranet.northwind.test | /home | 200
+2025-11-08 02:10:20 | 192.168.1.27 | GET | mail.northwind.test | /inbox | 200
+2025-11-08 02:11:02 | 192.168.1.55 | GET | news-daily.test | /today | 200
+2025-11-08 02:11:41 | 192.168.1.20 | GET | cdn.static-files.test | /lib/app.js | 200
+2025-11-08 02:12:20 | 192.168.1.63 | GET | updates.vendor-soft.test | /latest | 200
+2025-11-08 02:12:57 | 192.168.1.27 | GET | status.northwind.test | /ping?code=a1b2c3 | 200
+2025-11-08 02:13:30 | 192.168.1.55 | GET | cdn.static-files.test | /img/logo.png | 200
+2025-11-08 02:14:09 | 192.168.1.42 | POST | drop01.darkmirror.test | /report?code=x7q2m9 | 200
+2025-11-08 02:14:40 | 192.168.1.20 | GET | mail.northwind.test | /inbox | 200
+2025-11-08 02:15:22 | 192.168.1.63 | GET | news-daily.test | /sport | 200
+2025-11-08 02:16:30 | 192.168.1.42 | GET | intranet.northwind.test | /home | 200
+2025-11-08 02:17:15 | 192.168.1.27 | GET | updates.vendor-soft.test | /latest | 200

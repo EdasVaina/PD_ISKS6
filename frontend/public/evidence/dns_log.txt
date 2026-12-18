@@ -1,0 +1,13 @@
+# DNS log - one line per lookup: date time | client | domain | answer
+2025-11-08 02:09:41 | 192.168.1.20 | intranet.northwind.test | 10.0.0.5
+2025-11-08 02:10:12 | 192.168.1.27 | mail.northwind.test | 10.0.0.8
+2025-11-08 02:10:55 | 192.168.1.55 | news-daily.test | 198.51.100.45
+2025-11-08 02:11:30 | 192.168.1.20 | cdn.static-files.test | 198.51.100.60
+2025-11-08 02:12:02 | 192.168.1.63 | updates.vendor-soft.test | 198.51.100.20
+2025-11-08 02:12:48 | 192.168.1.27 | status.northwind.test | 10.0.0.9
+2025-11-08 02:13:19 | 192.168.1.55 | cdn.static-files.test | 198.51.100.60
+2025-11-08 02:14:07 | 192.168.1.42 | drop01.darkmirror.test | 203.0.113.77
+2025-11-08 02:14:33 | 192.168.1.20 | mail.northwind.test | 10.0.0.8
+2025-11-08 02:15:10 | 192.168.1.63 | news-daily.test | 198.51.100.45
+2025-11-08 02:16:25 | 192.168.1.42 | intranet.northwind.test | 10.0.0.5
+2025-11-08 02:17:02 | 192.168.1.27 | updates.vendor-soft.test | 198.51.100.20
